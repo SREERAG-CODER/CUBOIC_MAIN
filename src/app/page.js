@@ -79,7 +79,7 @@ export default function Home() {
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          video.play().catch(() => {});
+          video.play().catch(() => { });
         } else {
           video.pause();
         }
@@ -115,7 +115,7 @@ export default function Home() {
             aria-label="Visit ONOMEX"
             title="Visit ONOMEX"
           >
-            <span className={styles.onomaxText}>ONOMEX</span>
+            <img src="/onomex-logo.png" alt="ONOMEX logo" style={{height: '1.2rem', width: 'auto'}} />
             <svg
               className={styles.onomaxArrow}
               width="18"
@@ -228,9 +228,8 @@ export default function Home() {
                   {STORY_CONTENT.map((_, idx) => (
                     <button
                       key={idx}
-                      className={`${styles.indicatorDot} ${
-                        idx === activeStory ? styles.indicatorDotActive : ""
-                      }`}
+                      className={`${styles.indicatorDot} ${idx === activeStory ? styles.indicatorDotActive : ""
+                        }`}
                       aria-label={`Story ${idx + 1}`}
                     />
                   ))}
@@ -241,9 +240,8 @@ export default function Home() {
                   {STORY_CONTENT.map((content, idx) => (
                     <div
                       key={idx}
-                      className={`${styles.storyTextSlide} ${
-                        idx === activeStory ? styles.storyTextActive : ""
-                      }`}
+                      className={`${styles.storyTextSlide} ${idx === activeStory ? styles.storyTextActive : ""
+                        }`}
                     >
                       <span className={styles.storyLabel}>{content.label}</span>
                       <h3 className={styles.storyHeading}>{content.heading}</h3>
