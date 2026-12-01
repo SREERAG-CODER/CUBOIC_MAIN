@@ -230,7 +230,7 @@
   }
 
   .brandText {
-    font-size: 1rem;
+    font-size: clamp(1.15rem, 3.2vw, 1.35rem);
     letter-spacing: 0.12em;
   }
 
@@ -265,12 +265,12 @@
   }
 
   .brandText {
-    font-size: 0.92rem;
-    letter-spacing: 0.1em;
+    font-size: clamp(1.18rem, 4.8vw, 1.32rem);
+    letter-spacing: 0.11em;
   }
 
   .floatingBrandLink {
-    top: 13px;
+    top: 12px;
     left: 1rem;
   }
 

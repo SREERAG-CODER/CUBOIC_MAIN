@@ -1045,7 +1045,8 @@
   }
 
   .brandButton {
-    font-size: clamp(1rem, 4vw, 1.25rem);
+    font-size: clamp(1.15rem, 3.2vw, 1.35rem);
+    letter-spacing: 0.12em;
   }
 
   .onomaxText {
@@ -1212,7 +1213,8 @@
   }
 
   .brandButton {
-    font-size: clamp(0.9rem, 4.5vw, 1.15rem);
+    font-size: clamp(1.18rem, 4.8vw, 1.32rem);
+    letter-spacing: 0.11em;
   }
 
   .onomaxText {
